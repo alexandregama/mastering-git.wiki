@@ -14,3 +14,104 @@ Curious about what will happen next? Take a look of the awesome things that we w
 
 - We are not so perfect. So, we will make some mistakes and we will need to warn Git about that :(
 
+### Creating our first repository
+
+First of all, we will create our new project, called **petshop**. In the terminal of your choice (I love iTerm!), you can type the following command to create a new folder called **petshop** and go inside of it:
+
+```bash
+$ mkdir petshop && cd petshop
+```
+
+Nice! Now we have a new petshop project \o/. At this moment, Git are crazy to know about it. Let's do it and let git know about our big awesome project. Next, we will initialize a new **Git Repository** by typing the following command:
+
+```bash
+$ git init
+```
+
+I don't know which folder path you are using, but you will get something as:
+
+```bash
+$ Initialized empty Git repository in /Users/alexandregama/Developer/Java/workspace/petshop/.git/
+```
+
+Great! Now Git nows about our great plans! 
+That command above creates a new hidden folder named **.git**. You can see that typing the following:
+
+```bash
+$ ls -la
+total 0
+drwxr-xr-x    3 alexandregama  staff   102 Mar 22 22:18 .
+drwxr-xr-x  131 alexandregama  staff  4454 Mar 22 22:15 ..
+drwxr-xr-x   10 alexandregama  staff   340 Mar 22 22:18 .git
+```
+
+Note the hidden folder **.git**. This folder will be used by Git to configure some nice features. Ok, don't panic, we will see that soon :)
+
+Now that Git knows about us, let's create some files to petshop project. In the next commands we'll create 2 files with some texts inside them.
+
+First, we must create a cat-names.txt file to input nice cat names to petshop.
+
+```bash
+$ echo "Bella, Tigger, Chloe, Shadow" >> cat-names.txt
+```
+
+Second, we must create a dog-names.txt to input nice dog names to petshop
+
+```bash
+$ echo "Max, Charlie, Buddy" >> dog-names.txt
+```
+
+Great! Now we can ask git about how Git seems our files. We must see the **status** of the new files for Git. 
+Status? Hmm, try to type:
+
+```bash
+$ git status
+
+On branch master
+
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+	cat-names.txt
+	dog-names.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+```
+
+Uow! Note that Git can see the cute cat and dog names. But wait! They all are in the **Untracked files**. What it means?
+It means that Git can't track files changes. We must talk to Git start to track our files. To do that, just type the following:
+
+```bash
+$ git add cat-names.txt
+```
+
+Ok, we like dog also:
+
+```bash
+$ git add dog-names.txt
+```
+
+Note that we might ask Git for status of files. Try again:
+
+```bash
+$ git status
+
+On branch master
+
+Initial commit
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+
+	new file:   cat-names.txt
+	new file:   dog-names.txt
+```
+
+Awesome! Git now knows about project files and can tracks all file changes!
+
+
+
+
+
