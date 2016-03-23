@@ -143,7 +143,7 @@ Sometimes we might be organized with files that we need to add to staged area. W
 Remember to reset your files again, to be able to test this example. 
 Just type the following command:
 
-```bash
+```git
 $ git add -i
 
 *** Commands ***
